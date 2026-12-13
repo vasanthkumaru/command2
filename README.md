@@ -136,3 +136,124 @@ git log –oneline
 PART 10 – COMPARE COMMITS BETWEEN BRANCHES
 ➢ Compare the current branch with source-branch
 git cherry -v source-branch
+
+9th
+PART 1 – OPEN GIT BASH AND ENTER THE EXISTING EXPERIMENT 8 REPOSITORY
+➢ Open Git Bash
+Open the Windows Start menu, search for Git Bash, and launch it.
+
+➢ Navigate to the Desktop and open the Experiment8 folder created in Experiment 8
+cd Desktop
+cd Experiment8
+➢ Verify that this is the existing Git repository
+git status
+git branch
+
+Do not create another folder and do not run git init. Continue working in the same local repository used for Experiment 8.
+PART 2 – DISPLAY THE EXISTING COMMITS CREATED IN EXPERIMENT 8
+➢ Display the existing commit history
+git log --oneline
+PART 3 – SELECT A COMMIT ID FROM THE EXISTING HISTORY
+➢ Copy one commit ID from the output of git log --oneline
+git log --oneline
+PART 7 – SELECT A SPECIFIC COMMIT ID
+➢ Store the selected ID for reference
+In the commands below, replace COMMIT_ID with the actual ID copied from your own repository.
+git show COMMIT_ID
+PART 8 – VIEW ONLY THE COMMIT METADATA
+➢ Display one commit's metadata without the full change details
+git log -n 1 COMMIT_ID
+
+10th
+PART 1 – OPEN GIT BASH AND ENTER THE EXISTING EXPERIMENT 8 REPOSITORY
+➢ Open Git Bash
+Open the Windows Start menu, search for Git Bash, and launch it.
+➢ Navigate to the Desktop and open the existing Experiment8 folder
+cd Desktop
+cd Experiment8
+➢ Verify the repository
+git status
+git branch
+PART 2 – DISPLAY THE EXISTING COMMIT HISTORY
+➢ Display all commits in concise format
+git log --oneline
+➢ Display the complete commit history, including author and date
+git log
+PART 3 – LIST COMMITS BY A SPECIFIC AUTHOR
+➢ List commits made by JohnDoe
+git log --author="JohnDoe"
+This command displays commits whose author information matches JohnDoe.
+➢ Display the matching commits in concise format
+git log --oneline --author="JohnDoe"
+PART 4 – FILTER COMMITS BY DATE RANGE
+➢ Display commits made after January 1, 2023
+git log --since="2023-01-01"
+➢ Display commits made up to December 31, 2023
+git log --until="2023-12-31"
+PART 5 – FILTER COMMITS BY AUTHOR AND DATE RANGE
+➢ List commits made by JohnDoe between January 1, 2023 and December 31, 2023
+git log --author="JohnDoe" --since="2023-01-01" --until="2023-12-31"
+➢ Display the same result in concise format
+git log --oneline --author="JohnDoe" --since="2023-01-01" --until="2023-12-31"
+PART 6 – COUNT COMMITS MADE BY EACH AUTHOR
+➢ Display the number of commits made by each author
+git shortlog -s -n
+
+11th
+PART 1 – OPEN GIT BASH AND ENTER THE EXISTING EXPERIMENT 8 REPOSITORY
+➢ Open Git Bash
+Open the Windows Start menu, search for Git Bash, and launch it.
+➢ Navigate to the Desktop and open the existing Experiment8 folder
+cd Desktop
+cd Experiment8
+
+➢ Verify the repository
+git status
+git branch
+PART 2 – DISPLAY THE COMPLETE COMMIT HISTORY
+➢ Display all commits in the repository
+git log
+➢ Display the history in concise format
+git log --oneline
+PART 3 – DISPLAY THE LAST FIVE COMMITS
+➢ Display the last five commits in the repository history
+git log -n 5
+➢ Alternative command using the short option
+git log -5
+PART 4 – DISPLAY THE LAST FIVE COMMITS IN CONCISE FORMAT
+➢ Display the last five commits using one-line output
+git log --oneline -5
+PART 5 – DISPLAY THE LAST FIVE COMMITS WITH FILE STATISTICS
+➢ Display the last five commits along with file-change statistics
+git log --stat -5
+PART 6– VIEW DETAILS OF THE LATEST COMMIT
+➢ Display the details of the latest commit
+git show HEAD
+
+12th
+PART 1 – OPEN GIT BASH AND ENTER THE EXISTING EXPERIMENT 8 REPOSITORY
+➢ Open Git Bash
+Open the Windows Start menu, search for Git Bash, and launch it.
+➢ Navigate to the Desktop and open the existing Experiment8 folder
+cd Desktop
+cd Experiment8
+➢ Verify the repository status and current branch
+git status
+git branch
+PART 2 – DISPLAY THE EXISTING COMMIT HISTORY
+➢ Display the commit history in concise format
+git log --oneline
+➢ View the details of the selected commit
+git show COMMIT_ID
+PART 3 – CHECK THE WORKING TREE BEFORE REVERTING
+➢ Check the repository status
+git status
+PART 4 – REVERT A SPECIFIC COMMIT
+➢ Revert the selected commit
+git revert COMMIT_ID
+PART 5 – VERIFY THE REVERT COMMIT
+➢ Display the updated commit history
+git log --oneline
+PART 5 – VERIFY THE REVERT COMMIT
+➢ Display the updated commit history
+git log --oneline
